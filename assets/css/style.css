@@ -9,14 +9,15 @@
    ========================================================================= */
 
 :root {
-  --paper:    #EADDC1;
-  --paper-2:  #DCC9A3;
+  --paper:    #EBE5DC;
+  --paper-2:  #DDD5C8;
   --ink:      #29231B;
-  --ink-2:    #564E3D;
-  --ink-3:    #766A52;
-  --rule:     rgba(105, 76, 34, 0.22);
-  --accent:   #1C5C53;
-  --accent-2: #2C8076;
+  --ink-2:    #554E44;
+  --ink-3:    #61594E;
+  --rule:     rgba(90, 78, 62, 0.22);
+  --accent:   #4A6E66;   /* text: links, status, buttons — a lighter, greener shade, still 4.5:1 on the paper */
+  --accent-2: #3A5852;
+  --accent-line: #6D7F7F;   /* lines and marks only */
 
   --serif: "EB Garamond", "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
   --sans:  "Source Sans 3", "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
@@ -57,11 +58,11 @@ body::before {
   z-index: -1;
   pointer-events: none;
   background-image:
-    radial-gradient(ellipse 85% 70% at 50% 42%, rgba(250, 242, 222, 0.4), rgba(250, 242, 222, 0) 70%),
-    radial-gradient(ellipse 130% 110% at 50% 50%, rgba(140, 96, 38, 0) 55%, rgba(140, 96, 38, 0.08) 100%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.006' numOctaves='5' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.50 0 0 0 0 0.34 0 0 0 0 0.12 0.42 0 0 0 -0.19'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23f)'/%3E%3C/svg%3E"),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='700'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.011' numOctaves='4' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 0.98 0 0 0 0 0.92 0 -0.5 0 0 0.27'/%3E%3C/filter%3E%3Crect width='700' height='700' filter='url(%23f)'/%3E%3C/svg%3E"),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' seed='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.36 0 0 0 0 0.25 0 0 0 0 0.10 0.28 0 0 0 -0.105'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23f)'/%3E%3C/svg%3E");
+    radial-gradient(ellipse 85% 70% at 50% 42%, rgba(253, 250, 245, 0.4), rgba(253, 250, 245, 0) 70%),
+    radial-gradient(ellipse 130% 110% at 50% 50%, rgba(112, 98, 80, 0) 55%, rgba(112, 98, 80, 0.08) 100%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.006' numOctaves='5' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.46 0 0 0 0 0.41 0 0 0 0 0.34 0.42 0 0 0 -0.19'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23f)'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='700'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.011' numOctaves='4' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 0.99 0 0 0 0 0.96 0 -0.5 0 0 0.27'/%3E%3C/filter%3E%3Crect width='700' height='700' filter='url(%23f)'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' seed='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.34 0 0 0 0 0.30 0 0 0 0 0.25 0.28 0 0 0 -0.105'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23f)'/%3E%3C/svg%3E");
   background-size: 100% 100%, 100% 100%, 900px 900px, 700px 700px, 260px 260px;
 }
 
@@ -79,7 +80,7 @@ a {
   color: var(--accent);
   text-decoration: underline;
   text-decoration-thickness: 1px;
-  text-decoration-color: rgba(28, 92, 83, 0.35);
+  text-decoration-color: rgba(74, 110, 102, 0.35);
   text-underline-offset: 0.22em;
   transition: color 0.15s ease, text-decoration-color 0.15s ease;
 }
@@ -94,7 +95,7 @@ a.ext::after {
   text-decoration: none;
 }
 
-::selection { background: rgba(28, 92, 83, 0.18); }
+::selection { background: rgba(74, 110, 102, 0.18); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 1px; }
 
 .skip { position: absolute; left: -9999px; }
@@ -117,9 +118,9 @@ a.ext::after {
 .paper-actions > a {
   display: inline-block;
   padding: 0.55em 0.9em 0.5em;
-  border: 1px solid rgba(105, 76, 34, 0.32);
+  border: 1px solid rgba(90, 78, 62, 0.32);
   border-radius: 7px;
-  background: rgba(255, 250, 238, 0.28);
+  background: rgba(255, 253, 249, 0.34);
   color: var(--accent);
   font-size: 0.72rem;
   font-weight: 500;
@@ -133,7 +134,7 @@ a.ext::after {
 .btn:hover,
 .paper-actions > a:hover {
   border-color: var(--accent);
-  background: rgba(28, 92, 83, 0.08);
+  background: rgba(74, 110, 102, 0.08);
   color: var(--accent);
 }
 html:lang(ja) .btn,
@@ -183,7 +184,7 @@ html:lang(ja) .wordmark { font-size: 1.3rem; letter-spacing: 0.1em; }
   position: absolute;
   left: 0; right: 0; bottom: -1px;
   height: 2px;
-  background: var(--accent);
+  background: var(--accent-line);
 }
 
 .lang-switch {
@@ -217,12 +218,12 @@ html:lang(ja) .wordmark { font-size: 1.3rem; letter-spacing: 0.1em; }
 .portrait {
   margin: 0;
   padding: 7px;
-  border: 1px solid rgba(105, 76, 34, 0.36);
+  border: 1px solid rgba(90, 78, 62, 0.36);
   border-radius: 2px;
-  background: rgba(252, 247, 233, 0.62);
+  background: rgba(252, 249, 244, 0.66);
   box-shadow:
-    0 1px 2px rgba(70, 46, 16, 0.10),
-    0 12px 24px -14px rgba(70, 46, 16, 0.38);
+    0 1px 2px rgba(56, 48, 38, 0.10),
+    0 12px 24px -14px rgba(56, 48, 38, 0.38);
 }
 .portrait img {
   width: 100%;
@@ -230,7 +231,7 @@ html:lang(ja) .wordmark { font-size: 1.3rem; letter-spacing: 0.1em; }
   object-fit: cover;
   object-position: 50% 30%;
   background: var(--paper-2);
-  box-shadow: 0 0 0 1px rgba(105, 76, 34, 0.26);
+  box-shadow: 0 0 0 1px rgba(90, 78, 62, 0.26);
 }
 
 .name {
@@ -409,7 +410,7 @@ html:lang(ja) .paper-title { letter-spacing: 0; }
 }
 html:lang(ja) .paper-more summary { font-size: 0.78rem; letter-spacing: 0.05em; }
 .paper-more summary::-webkit-details-marker { display: none; }
-.paper-more summary::before { content: "+"; width: 0.7em; font-size: 1.25em; line-height: 1; color: var(--accent); }
+.paper-more summary::before { content: "+"; width: 0.7em; font-size: 1.25em; line-height: 1; color: var(--accent-line); }
 .paper-more details[open] > summary::before { content: "\2212"; }
 .paper-more summary:hover { color: var(--accent); }
 
