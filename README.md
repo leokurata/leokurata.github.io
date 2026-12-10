@@ -157,7 +157,8 @@ python3 -m http.server 8000
 - `--paper`：背景色　`--ink`：本文色
 - `--serif`：氏名・見出し・論文タイトルの Garamond／明朝（EB Garamond / しっぽり明朝）
 - `--sans`：本文・メニューのゴシック体（Source Sans 3 / Zen Kaku Gothic New）
-- `--paper`：羊皮紙調の背景色（`#ECE5D6`）
+- `--paper`：グレージュの紙の背景色（`#EBE5DC`）
+- `--accent`：リンクなどの文字色（`#4A6E66`）、`--accent-line`：タブの下線などの線の色（`#6D7F7F`）
 - `--label`：左側の見出し列の幅（全ページ共通）
 
 フォントを変更する場合は、各 HTML の `<head>` 内 Google Fonts の `<link>` も
