@@ -11,6 +11,18 @@
    ========================================================================= */
 window.NEWS = [
   {
+    date: "2026/12/18",
+    year: "2026",
+    en: 'My coauthor, Kensei Nakamura, will make a presentation of “Beyond Harsanyian Utilitarianism: Concave Aggregation under Risk and Uncertainty” at <a href="https://sites.google.com/view/tusxii2026/conference-program">Time, Uncertainty, and Strategy XII 2026</a>.',
+    ja: '共著者の中村さん（Kensei Nakamura）が「Beyond Harsanyian Utilitarianism: Concave Aggregation under Risk and Uncertainty」について <a href="https://sites.google.com/view/tusxii2026/conference-program">Time, Uncertainty, and Strategy XII 2026</a> にて発表します。'
+  },
+  {
+    date: "2026/12/6",
+    year: "2026",
+    en: 'I gave an oral and a poster presentation of “Inequality Averse Preferences: Generalization and Axiomatization” at the <a href="https://www.abef.jp/conf2026/">20th Annual Meeting of the Association of Behavioral Economics and Finance</a>.',
+    ja: '「Inequality Averse Preferences: Generalization and Axiomatization」について <a href="https://www.abef.jp/conf2026/">行動経済学会 第20回大会</a> にて口頭発表およびポスター発表を行いました。'
+  },
+  {
     date: "2026/11/12–13",
     year: "2026",
     en: 'I will make a presentation of “Classification Aggregation with Multiple Memberships” at the <a href="https://carmenbevia-sketch.github.io/Japan-Spain-meeting-2026/">10th Spain–Japan Meeting on Economic Theory</a>.',
